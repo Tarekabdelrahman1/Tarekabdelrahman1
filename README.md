@@ -1,125 +1,318 @@
 <div align="center">
 
 # Hi, I'm Tarek Abdelrahman 👋
-### DevOps & Cloud Engineer | Building reliable, automated, cloud-native infrastructure
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tarek-abdelrahmann1)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tarekabdelrahman2002@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tarekabdelrahman1)
+### DevOps & Cloud Engineer
+
+**Cloud Infrastructure • Kubernetes • CI/CD • Infrastructure as Code • Observability • DevSecOps**
+
+Building secure, automated, observable, and reliable cloud-native infrastructure.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tarek_Abdelrahman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tarek-abdelrahmann1)
+[![GitHub](https://img.shields.io/badge/GitHub-Tarekabdelrahman1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tarekabdelrahman1)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tarekabdelrahman2002@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-I'm a **DevOps & Cloud Engineer** based in Cairo, Egypt, passionate about automating infrastructure, building resilient CI/CD pipelines, and designing cloud-native systems that just *work*. My background bridges Electronics & Communications Engineering with hands-on systems administration and cloud architecture — giving me a strong foundation in both the "why" and the "how" of modern infrastructure.
+I'm a **DevOps & Cloud Engineer** with a background in **Electronics & Communications Engineering** and professional training in **Systems Administration at ITI – MCIT**.
 
-- 🎓 Currently completing a 9-month Professional Diploma in **Systems Administration** at **ITI (MCIT)**
-- 🛠️ I love turning manual, error-prone processes into **zero-touch GitOps pipelines**
-- ☁️ Multi-cloud minded — comfortable across **AWS, Azure, GCP, and Huawei Cloud**
-- 📈 Big believer in observability: if it's not monitored, it's not done
-- 🌱 Currently leveling up my **Kubernetes** and **GitOps** skills
+I enjoy designing infrastructure that is **automated, reproducible, secure, observable, and resilient**.
 
----
+My work focuses on the full infrastructure lifecycle:
 
-## 🧰 Tech Stack
+**Provision → Configure → Build → Secure → Deploy → Observe → Improve**
 
-### DevOps & Automation
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+- ☁️ Building cloud infrastructure across **AWS, Azure, GCP, and Huawei Cloud**
+- ☸️ Deploying and managing containerized workloads with **Docker, Kubernetes, and OpenShift**
+- 🏗️ Provisioning infrastructure using **Terraform**
+- ⚙️ Automating configuration with **Ansible**
+- 🔁 Building CI/CD and GitOps workflows using **Jenkins, GitHub Actions, and Argo CD**
+- 🔐 Expanding my work into **DevSecOps and secure software delivery**
+- 📊 Implementing observability with **Prometheus, Grafana, and OpenTelemetry**
+- 🐧 Strong foundation in **Linux administration, networking, virtualization, and systems engineering**
 
-### Cloud Platforms
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Huawei Cloud](https://img.shields.io/badge/Huawei%20Cloud-FF0000?style=flat-square&logo=huawei&logoColor=white)
-
-### Systems & Databases
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle%20DB-F80000?style=flat-square&logo=oracle&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-### Languages & Scripting
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+📍 **Alexandria, Egypt**
 
 ---
 
-## 🏆 Certifications
+## 🔐 Current Focus — DevSecOps
+
+I'm currently expanding my DevOps work toward **DevSecOps**, with a focus on integrating security directly into infrastructure and software delivery workflows.
+
+### 📘 [DevSecOps Guide](https://github.com/Tarekabdelrahman1/DevSecOps-guide)
+
+I'm building this repository into a practical DevSecOps reference that connects security with the technologies I already work with across:
+
+`CI/CD` • `Containers` • `Kubernetes` • `Infrastructure as Code` • `Cloud` • `GitOps` • `Observability`
+
+The goal is to document practical approaches for moving from:
+
+> **DevOps → Secure DevOps → DevSecOps**
+
+with security treated as part of the delivery lifecycle rather than a final validation step.
+
+---
+
+# 🛠️ Engineering Stack
+
+## ☸️ Containers, Kubernetes & GitOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,openshift" />
+</p>
+
+`Docker` `Kubernetes` `OpenShift` `K3s` `Argo CD` `Helm`
+
+---
+
+## 🔁 CI/CD & Automation
+
+<p>
+<img src="https://skillicons.dev/icons?i=jenkins,githubactions,terraform,ansible,git,github" />
+</p>
+
+`Jenkins` `GitHub Actions` `Terraform` `Ansible` `Git` `GitHub`
+
+---
+
+## ☁️ Cloud Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp" />
+</p>
+
+`AWS` `Microsoft Azure` `Google Cloud Platform` `Huawei Cloud`
+
+---
+
+## 📊 Observability
+
+<p>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana" />
+</p>
+
+`Prometheus` `Grafana` `OpenTelemetry` `Kubernetes Health Probes` `Alerting`
+
+---
+
+## 🐧 Systems & Infrastructure
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,nginx" />
+</p>
+
+`Linux` `Windows Server` `VMware vSphere` `Networking` `Apache` `Nginx` `Storage`
+
+---
+
+## 🗄️ Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres" />
+</p>
+
+`Oracle Database` `PostgreSQL` `SQL` `PL/SQL` `Backup & Recovery` `Database Monitoring`
+
+---
+
+## 💻 Programming & Scripting
+
+<p>
+<img src="https://skillicons.dev/icons?i=go,python,bash" />
+</p>
+
+`Go` `Python` `Bash`
+
+---
+
+# 🚀 Featured Engineering Work
+
+## 🔐 DevSecOps Guide
+
+### [View Repository →](https://github.com/Tarekabdelrahman1/DevSecOps-guide)
+
+`DevSecOps` `CI/CD Security` `Cloud Security` `Containers` `Kubernetes`
+
+A growing engineering reference focused on connecting **security with modern DevOps workflows**.
+
+This project represents the next stage of my work: moving beyond deployment automation into **secure software and infrastructure delivery**.
+
+---
+
+## 📊 Kubernetes End-to-End CI/CD & Observability
+
+### [View Repository →](https://github.com/Tarekabdelrahman1/k8s-observability-cicd)
+
+`K3s` `Jenkins` `Nexus` `Docker` `Trivy` `Prometheus` `Grafana` `Slack`
+
+Built an end-to-end CI/CD and observability environment for containerized applications running on Kubernetes.
+
+**Highlights**
+
+- Built a Jenkins-based CI/CD pipeline
+- Containerized application workloads using Docker
+- Integrated Nexus for artifact management
+- Added container vulnerability scanning with **Trivy**
+- Automated Kubernetes deployments
+- Implemented Kubernetes readiness and liveness probes
+- Integrated **Prometheus + Grafana** monitoring
+- Added operational notifications through Slack
+
+**What it demonstrates:**  
+CI/CD automation, container security, Kubernetes operations, observability, artifact management, and production-oriented deployment practices.
+
+---
+
+## 🚗 CAR-RENT — Infrastructure as Code & Automated Deployment
+
+### [View Repository →](https://github.com/Tarekabdelrahman1/CAR-RENT-REPO)
+
+`AWS` `Terraform` `Ansible` `AWS SSM` `React` `Laravel` `PostgreSQL`
+
+Cloud infrastructure and deployment automation supporting a full-stack car rental platform.
+
+**Highlights**
+
+- Provisioned AWS resources using **Terraform**
+- Automated configuration and deployments using **Ansible**
+- Used **AWS Systems Manager** for infrastructure management
+- Supported React, Laravel, and PostgreSQL workloads
+- Designed repeatable infrastructure and deployment processes
+
+**What it demonstrates:**  
+Infrastructure as Code, AWS automation, configuration management, application infrastructure, and deployment engineering.
+
+---
+
+## ☁️ AWS Resume Application
+
+### [View Repository →](https://github.com/Tarekabdelrahman1/Aws-Resume-App)
+
+An AWS-focused project demonstrating practical cloud engineering and application infrastructure.
+
+**Focus:**  
+`AWS` • `Cloud Infrastructure` • `Automation` • `Application Deployment`
+
+---
+
+## 🔭 OpenTelemetry & Observability Lab
+
+### [View Repository →](https://github.com/Tarekabdelrahman1/opentelemetry-repo)
+
+Hands-on work around modern application telemetry and observability.
+
+**Focus:**  
+`OpenTelemetry` • `Observability` • `Metrics` • `Tracing` • `Cloud-Native Monitoring`
+
+---
+
+## 🐳 Containerization Lab
+
+### [View Repository →](https://github.com/Tarekabdelrahman1/docker-patient-records)
+
+Practical containerization work demonstrating Docker-based application packaging and infrastructure practices.
+
+**Focus:**  
+`Docker` • `Containers` • `Application Infrastructure`
+
+---
+
+# 🧭 Portfolio Map
+
+My repositories are intentionally building toward a broader **Cloud + DevOps + DevSecOps engineering profile**:
+
+| Engineering Area | Repository |
+|---|---|
+| 🔐 DevSecOps | [DevSecOps-guide](https://github.com/Tarekabdelrahman1/DevSecOps-guide) |
+| ☸️ Kubernetes | [k8s-observability-cicd](https://github.com/Tarekabdelrahman1/k8s-observability-cicd) |
+| 📊 Observability | [opentelemetry-repo](https://github.com/Tarekabdelrahman1/opentelemetry-repo) |
+| 🏗️ Infrastructure as Code | [CAR-RENT-REPO](https://github.com/Tarekabdelrahman1/CAR-RENT-REPO) |
+| ☁️ AWS | [Aws-Resume-App](https://github.com/Tarekabdelrahman1/Aws-Resume-App) |
+| 🐳 Containers | [docker-patient-records](https://github.com/Tarekabdelrahman1/docker-patient-records) |
+| 🔁 CI/CD Practice | [simple-java-app](https://github.com/Tarekabdelrahman1/simple-java-app) |
+
+---
+
+# 🏆 Certifications
 
 | Certification | Issuer |
 |---|---|
-| 🎖️ Red Hat Certified System Administrator (RHCSA – EX200) | Red Hat |
-| ☁️ AWS Certified Solutions Architect – Associate (SAA-C03) | AWS |
-| ☁️ AWS Certified CloudOps Engineer – Associate (SOA-C02) | AWS |
-| ☁️ AWS Certified Cloud Practitioner (CLF-C02) | AWS |
-| 🔷 Microsoft Certified: Azure Administrator Associate (AZ-104) | Microsoft |
-| 🌐 HCCDA – Tech Essentials | Huawei Cloud |
+| 🎖️ **Red Hat Certified System Administrator — RHCSA (EX200)** | Red Hat |
+| ☁️ **AWS Certified Solutions Architect – Associate (SAA-C03)** | Amazon Web Services |
+| ☁️ **AWS Certified CloudOps Engineer – Associate (SOA-C02)** | Amazon Web Services |
+| ☁️ **AWS Certified Cloud Practitioner (CLF-C02)** | Amazon Web Services |
+| 🔷 **Microsoft Certified: Azure Administrator Associate (AZ-104)** | Microsoft |
+| 🌐 **Associate Cloud Engineer (ACE)** | Google Cloud |
+| ☁️ **HCCDA – Tech Essentials** | Huawei Cloud |
 
 ---
 
-## 💼 Featured Projects
+# 🎓 Education & Professional Training
 
-### 🔁 [Ultimate GitOps CI/CD Pipeline for Microservices](https://github.com/Tarekabdelrahman1/)
-`AWS EKS` `Kubernetes` `GitHub Actions` `Argo CD` `ALB` `IAM/OIDC`
-Secure, zero-touch GitOps deployment pipeline on AWS EKS — fully automated from commit to production using GitHub Actions and Argo CD, with IAM/OIDC for keyless authentication.
+### Information Technology Institute — ITI, MCIT
 
-### 📊 [Kubernetes End-to-End Application Observability Stack](https://github.com/Tarekabdelrahman1//k8s-observability-cicd)
-`K3s` `Jenkins` `Nexus` `Docker` `Node.js` `Prometheus` `Grafana` `Slack`
-A secure Jenkins CI/CD pipeline that scans images with Trivy, ships artifacts through Nexus, and deploys to Kubernetes — with Prometheus + Grafana wired into health probes for real-time observability and Slack alerts.
+**9-Month Professional Training Diploma — Systems Administration**  
+Intake 46 · October 2025 – June 2026
 
-### 🩺 [IoT Cloud-Based Health Monitoring System](https://github.com/Tarekabdelrahman1) — *Graduation Project (A+)*
-`AWS` `Ansible` `Docker` `Jenkins` `VMware ESXi` `ESP32`
-End-to-end IoT health monitoring platform with automated microservice deployment and server configuration via Docker, Jenkins, and Ansible.
+Core focus:
 
-### 🌍 [Multi-Region Web Infrastructure on AWS](https://github.com/Tarekabdelrahman1)
-`VPC` `EC2` `ALB` `RDS`
-Highly available, fault-tolerant AWS infrastructure with cross-region RDS replication for disaster recovery.
-
-### 🚗 [CAR-RENT: Cloud-Native Full-Stack Project](https://github.com/Tarekabdelrahman1)
-`AWS` `Terraform` `Ansible` `React` `Laravel` `PostgreSQL`
-Full-stack car rental platform with infrastructure provisioned via Terraform and zero-touch deployment pipelines using Ansible and AWS SSM.
+`Linux Administration` • `Networking` • `Cloud` • `Containers` • `Automation` • `Virtualization` • `Databases`
 
 ---
 
-## 🎓 Education
+### Alexandria University
 
-**Information Technology Institute (ITI – MCIT)**
-9-Month Professional Diploma — Systems Administration (Intake 46) · *10/2025 – 06/2026*
+**B.Sc. in Electronics & Communications Engineering**  
+Faculty of Engineering · September 2020 – July 2025
 
-**B.Sc. in Electronics & Communications Engineering**
-Faculty of Engineering, Alexandria University · *09/2020 – 07/2025*
-🏅 GPA: 3.67/4 (Excellent) · Class Rank: 6th
+- **Grade:** Excellent
+- **GPA:** 3.67 / 4.00
+- **Class Rank:** 6th
+- **Graduation Project:** IoT Cloud-Based Health Monitoring System
+- **Project Grade:** Excellent (A+)
 
 ---
 
-## 📫 Let's Connect
+# 🎯 Engineering Interests
+
+I'm especially interested in roles and projects involving:
+
+- DevOps Engineering
+- Cloud Engineering
+- Platform Engineering
+- DevSecOps
+- Kubernetes & Container Platforms
+- Infrastructure as Code
+- CI/CD & GitOps
+- Linux & Systems Engineering
+- Site Reliability Engineering
+- Observability & Monitoring
+- Cloud Security & Secure Infrastructure Automation
+
+---
+
+# 🤝 Let's Connect
+
+I'm open to **DevOps, Cloud, Platform Engineering, Infrastructure, and DevSecOps opportunities**.
+
+If you're working on cloud-native infrastructure, automation, Kubernetes, observability, or secure CI/CD, feel free to connect.
+
+📧 **Email:** [tarekabdelrahman2002@gmail.com](mailto:tarekabdelrahman2002@gmail.com)
+
+💼 **LinkedIn:** [linkedin.com/in/tarek-abdelrahmann1](https://linkedin.com/in/tarek-abdelrahmann1)
+
+💻 **GitHub:** [github.com/Tarekabdelrahman1](https://github.com/Tarekabdelrahman1)
+
+---
 
 <div align="center">
 
-I'm always open to discussing DevOps, cloud architecture, or interesting automation challenges.
-Feel free to reach out!
+### Automate. Secure. Observe. Improve.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tarek-abdelrahmann1)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tarekabdelrahman2002@gmail.com)
+**DevOps is not only about deploying faster — it's about building systems that are repeatable, reliable, observable, and secure.**
 
-</div>
-
----
-
-<div align="center">
-<sub>🛠️ Built with Docker, deployed with Jenkins, monitored with Grafana — and a lot of coffee ☕</sub>
 </div>
